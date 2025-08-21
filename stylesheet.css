@@ -1,54 +1,54 @@
-/* Panel indicator label - scoped to extension */
+/* Panel indicator label */
 .bitcoin-price-indicator .bitcoin-price-label {
     font-weight: 600;
     color: #f7931a !important; /* Force orange color */
-    font-size: 13px; /* Slightly smaller for elegance */
+    font-size: 13px;
 }
 
-/* Dropdown menu container - scoped to extension */
+/* Dropdown menu container */
 .bitcoin-price-indicator.bitcoin-popup-menu {
     background-color: #1a0f08;
     border: 1px solid rgba(247, 147, 26, 0.3);
-    border-radius: 8px; /* Slightly less rounded */
-    padding: 4px; /* Reduced padding */
-    width: 245px; /* Reduced from 240px */
-    border-radius: 12px;
+    border-radius: 24px;
+    padding: 12px;
+    min-width: 170px;
+    max-width: 210px;
 }
 
-/* Add Alert button - scoped primary action with improved hover */
+/* Add Alert button */
 .bitcoin-price-indicator .bitcoin-bell-item {
-    background-color: #f7931a; /* Solid color instead of gradient for cleaner look */
+    background-color: #f7931a;
     color: #ffffff;
-    font-weight: 500; /* Slightly less bold */
-    font-size: 12px; /* Smaller font */
+    font-weight: 500;
+    font-size: 12px;
     border-radius: 5px;
-    padding: 5px 8px; /* Reduced padding */
-    margin: 2px 2px 2px 0; /* Reduced margins */
+    padding: 5px 8px;
+    margin: 2px 2px 2px 0;
     width: 50%;
     box-sizing: border-box;
     text-align: center;
-    border: 1px solid transparent; /* Add invisible border for smooth transition */
-    transition: all 0.2s ease; /* Smooth transition matching refresh button */
+    border: 1px solid transparent;
+    transition: all 0.2s ease;
 }
 
 .bitcoin-price-indicator .bitcoin-bell-item:hover {
-    background-color: #ff9800; /* Simple color change instead of gradient swap */
-    border-color: rgba(255, 152, 0, 0.3); /* Subtle border on hover */
-    transform: translateY(-0.5px); /* Very subtle lift, reduced from -1px */
-    box-shadow: 0 2px 6px rgba(247, 147, 26, 0.25); /* Softer shadow */
+    background-color: #ff9800;
+    border-color: rgba(255, 152, 0, 0.3);
+    transform: translateY(-0.5px);
+    box-shadow: 0 2px 6px rgba(247, 147, 26, 0.25);
 }
 
 .bitcoin-price-indicator .bitcoin-bell-item:active {
-    background-color: #ef6c00; /* Darker on click */
+    background-color: #ef6c00;
     transform: translateY(0px);
     box-shadow: 0 1px 3px rgba(247, 147, 26, 0.2);
 }
 
-/* Alert item container - scoped */
+/* Alert item container */
 .bitcoin-price-indicator .bitcoin-popup-menu-item-box {
-    spacing: 4px; /* Reduced from 6px */
-    padding: 4px 8px; /* Reduced padding */
-    margin: 2px 0; /* Reduced margins */
+    spacing: 4px;
+    padding: 4px 8px;
+    margin: 2px 0;
     border-radius: 5px;
     background-color: rgba(247, 147, 26, 0.06);
     border: 1px solid rgba(247, 147, 26, 0.15);
@@ -60,19 +60,19 @@
     border-color: rgba(247, 147, 26, 0.25);
 }
 
-/* Alert value label - scoped */
+/* Alert value label */
 .bitcoin-price-indicator .bitcoin-alert-label {
     color: #ffa726;
-    font-size: 12px; /* Reduced from 13px */
+    font-size: 12px;
     font-weight: 500;
     x-expand: true;
 }
 
-/* Trash button - scoped */
+/* Trash button */
 .bitcoin-price-indicator .bitcoin-popup-menu-icon {
-    width: 20px; /* Reduced from 24px */
+    width: 20px;
     height: 20px;
-    padding: 3px; /* Reduced from 4px */
+    padding: 3px;
     border-radius: 3px;
     background-color: rgba(230, 81, 0, 0.08);
     border: 1px solid rgba(230, 81, 0, 0.15);
@@ -87,9 +87,9 @@
     background-color: rgba(230, 81, 0, 0.3);
 }
 
-/* Trash icon size - scoped */
+/* Trash icon size */
 .bitcoin-price-indicator .bitcoin-popup-menu-icon StIcon {
-    icon-size: 12px; /* Reduced from 14px */
+    icon-size: 12px;
     color: #ef6c00;
 }
 
@@ -97,16 +97,16 @@
     color: #e65100;
 }
 
-/* Refresh button - scoped secondary action */
+/* Refresh button */
 .bitcoin-price-indicator .bitcoin-refresh-item {
     background-color: rgba(247, 147, 26, 0.1);
     color: #ffb74d;
-    margin: 2px 0 2px 2px; /* Reduced margins */
-    padding: 5px 8px; /* Reduced padding */
+    margin: 2px 0 2px 2px;
+    padding: 5px 8px;
     border-radius: 5px;
     border: 1px solid rgba(247, 147, 26, 0.2);
     font-weight: 500;
-    font-size: 12px; /* Smaller font */
+    font-size: 12px;
     width: 50%;
     box-sizing: border-box;
     text-align: center;
@@ -117,7 +117,7 @@
     background-color: rgba(247, 147, 26, 0.18);
     border-color: rgba(247, 147, 26, 0.35);
     color: #ffc107;
-    transform: translateY(-0.5px); /* Add subtle lift to refresh button too */
+    transform: translateY(-0.5px);
 }
 
 .bitcoin-price-indicator .bitcoin-refresh-item:active {
@@ -125,16 +125,16 @@
     transform: translateY(0px);
 }
 
-/* Button box for Refresh and Add Alert - scoped */
+/* Button box for Refresh and Add Alert */
 .bitcoin-price-indicator .bitcoin-button-box {
     width: 100%;
-    spacing: 4px; /* Reduced from 6px */
+    spacing: 4px;
 }
 
 /* Button item container - no hover effect */
 .bitcoin-price-indicator .bitcoin-button-item {
     background-color: transparent;
-    margin-top: 2px; /* Further reduced */
+    margin-top: 2px;
 }
 
 .bitcoin-price-indicator .bitcoin-button-item:hover,
@@ -147,35 +147,35 @@
 .bitcoin-price-indicator .bitcoin-button-box > * {
     width: 50%;
     text-align: center;
-    min-width: 100px; /* Reduced from 110px */
+    min-width: 75px;
 }
 
-/* Modal dialog - scoped */
+/* Modal dialog */
 .bitcoin-price-indicator .bitcoin-modal-dialog {
     background-color: #1a0f08;
     border: 1px solid rgba(247, 147, 26, 0.4);
-    border-radius: 8px;
-    padding: 10px; /* Reduced from 12px */
-    min-width: 200px; /* Reduced from 300px */
-    max-width: 250px; /* Reduced from 350px */
+    border-radius: 12px;
+    padding: 10px;
+    min-width: 280px;
+    max-width: 320px;
 }
 
 .bitcoin-price-indicator .modal-dialog-content-box {
-    spacing: 5px; /* Reduced from 6px */
+    spacing: 5px;
 }
 
 .bitcoin-price-indicator .modal-dialog-button-box {
-    spacing: 5px; /* Reduced from 6px */
+    spacing: 5px;
 }
 
-/* Entry field - scoped */
+/* Entry field */
 .bitcoin-price-indicator .bitcoin-entry {
     background-color: rgba(247, 147, 26, 0.05);
     border: 1px solid rgba(247, 147, 26, 0.25);
     border-radius: 4px;
     color: #ffffff;
-    padding: 5px; /* Reduced from 6px */
-    font-size: 12px; /* Reduced from 13px */
+    padding: 5px;
+    font-size: 12px;
     selection-background-color: #f7931a;
     selected-color: #ffffff;
 }
@@ -185,21 +185,21 @@
     background-color: rgba(247, 147, 26, 0.08);
 }
 
-/* Dialog buttons - scoped */
+/* Dialog buttons */
 .bitcoin-price-indicator .bitcoin-modal-button {
     border-radius: 4px;
-    padding: 5px 10px; /* Reduced padding */
+    padding: 5px 10px;
     font-weight: 500;
-    font-size: 12px; /* Reduced from 13px */
-    min-width: 70px; /* Reduced from 80px */
+    font-size: 12px;
+    min-width: 70px;
 }
 
-/* Cancel button - scoped */
+/* Cancel button */
 .bitcoin-price-indicator .bitcoin-modal-button.bitcoin-cancel-button {
     background-color: rgba(255, 255, 255, 0.08);
     color: #ffb74d;
     border: 1px solid rgba(255, 183, 77, 0.25);
-    transition: all 0.2s ease; /* Add transition for consistency */
+    transition: all 0.2s ease;
 }
 
 .bitcoin-price-indicator .bitcoin-modal-button.bitcoin-cancel-button:hover {
@@ -207,12 +207,12 @@
     border-color: rgba(255, 183, 77, 0.4);
 }
 
-/* Add Alert button in dialog - scoped */
+/* Add Alert button in dialog */
 .bitcoin-price-indicator .bitcoin-modal-button.bitcoin-add-alert-button {
-    background-color: #f7931a; /* Solid color for consistency */
+    background-color: #f7931a;
     color: #ffffff;
     border: 1px solid transparent;
-    transition: all 0.2s ease; /* Add transition */
+    transition: all 0.2s ease;
 }
 
 .bitcoin-price-indicator .bitcoin-modal-button.bitcoin-add-alert-button:hover {
@@ -220,18 +220,18 @@
     border-color: rgba(255, 152, 0, 0.3);
 }
 
-/* Dialog title - scoped */
+/* Dialog title */
 .bitcoin-price-indicator .bitcoin-dialog-title {
-    font-size: 13px; /* Reduced from 14px */
+    font-size: 13px;
     font-weight: bold;
     color: #f7931a;
-    margin-bottom: 5px; /* Reduced from 6px */
+    margin-bottom: 5px;
 }
 
-/* Popup menu item - scoped to prevent style bleeding */
+/* Popup menu item */
 .bitcoin-price-indicator .bitcoin-popup-menu-item {
     color: #ffffff;
-    font-size: 12px; /* Reduced from 13px */
+    font-size: 12px;
     width: 100%;
 }
 
@@ -239,53 +239,53 @@
     background-color: rgba(247, 147, 26, 0.12);
 }
 
-/* Ensure text colors in popup menu - scoped */
+/* Ensure text colors in popup menu */
 .bitcoin-price-indicator .bitcoin-popup-menu StLabel {
     color: #ffffff;
 }
 
-/* Notification banner - scoped */
+/* Notification banner */
 .bitcoin-price-indicator .bitcoin-notification-banner {
-    background-color: #f7931a; /* Solid color for cleaner look */
+    background-color: #f7931a;
     border: none;
     border-radius: 5px;
     color: #ffffff;
-    padding: 6px 10px; /* Reduced padding */
+    padding: 6px 10px;
 }
 
-/* Popup menu content - scoped */
+/* Popup menu content */
 .bitcoin-price-indicator .popup-menu-content {
     padding: 0;
 }
 
 /* Icon dimensions and colors */
 .bitcoin-price-indicator .bitcoin-refresh-icon {
-    icon-size: 14px; /* Reduced from 16px */
+    icon-size: 14px;
     color: #ffb74d;
 }
 
 .bitcoin-price-indicator .bitcoin-bell-icon {
-    icon-size: 14px; /* Reduced from 16px */
+    icon-size: 14px;
     color: #ffffff;
 }
 
-/* Separator - scoped */
+/* Separator */
 .bitcoin-price-indicator .bitcoin-popup-separator {
-    margin: 2px 0; /* Further reduced */
+    margin: 2px 0;
 }
 
 /* Fix button text alignment and ensure consistent spacing */
 .bitcoin-price-indicator .bitcoin-refresh-box,
 .bitcoin-price-indicator .bitcoin-bell-box {
     justify-content: center;
-    spacing: 3px; /* Reduced from 4px */
+    spacing: 3px;
     width: 100%;
 }
 
 /* Ensure refresh and bell labels have consistent styling */
 .bitcoin-price-indicator .bitcoin-refresh-label,
 .bitcoin-price-indicator .bitcoin-bell-label {
-    font-size: 12px; /* Reduced from 13px */
+    font-size: 12px;
     font-weight: 500;
     text-align: center;
 }

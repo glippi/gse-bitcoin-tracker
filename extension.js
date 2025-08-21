@@ -4,7 +4,7 @@ import GLib from 'gi://GLib';
 import Soup from 'gi://Soup';
 import St from 'gi://St';
 
-import {Extension} from 'resource:///org/gnome/shell/extensions/extension.js';
+import { Extension } from 'resource:///org/gnome/shell/extensions/extension.js';
 import * as Main from 'resource:///org/gnome/shell/ui/main.js';
 import * as MessageTray from 'resource:///org/gnome/shell/ui/messageTray.js';
 import * as ModalDialog from 'resource:///org/gnome/shell/ui/modalDialog.js';
@@ -44,7 +44,7 @@ export default class BitcoinPriceExtension extends Extension {
 
         // Create a panel indicator with a dropdown menu
         this._indicator = new PanelMenu.Button(0.0, this.metadata.name, false);
-        
+
         // Add custom class to the menu and scope it
         this._indicator.add_style_class_name('bitcoin-price-indicator');
         this._indicator.menu.box.style_class = 'bitcoin-price-indicator bitcoin-popup-menu';
@@ -147,14 +147,14 @@ export default class BitcoinPriceExtension extends Extension {
         this._alerts.forEach((alert, index) => {
             const item = new PopupMenu.PopupBaseMenuItem();
             item.style_class = 'bitcoin-popup-menu-item';
-            const box = new St.BoxLayout({ 
+            const box = new St.BoxLayout({
                 style_class: 'bitcoin-popup-menu-item-box',
                 vertical: false,
                 x_expand: true // Ensure full width
             });
-            
+
             // Alert value label
-            const label = new St.Label({ 
+            const label = new St.Label({
                 text: `Alert at ${alert.toLocaleString()}`,
                 style_class: 'bitcoin-alert-label',
                 y_align: Clutter.ActorAlign.CENTER,
@@ -164,14 +164,14 @@ export default class BitcoinPriceExtension extends Extension {
 
             // Trash button
             const trashButton = new St.Button({
-                child: new St.Icon({ 
+                child: new St.Icon({
                     icon_name: 'user-trash-symbolic',
                     style_class: 'bitcoin-trash-icon'
                 }),
                 style_class: 'bitcoin-popup-menu-icon',
                 can_focus: true
             });
-            
+
             trashButton.connect('clicked', () => {
                 this._alerts.splice(index, 1);
                 this._saveAlerts();
@@ -181,7 +181,7 @@ export default class BitcoinPriceExtension extends Extension {
                 const notification = new MessageTray.Notification(this._source, title, body, { bannerStyleClass: 'bitcoin-notification-banner' });
                 this._source.showNotification(notification);
             });
-            
+
             box.add_child(trashButton);
             item.add_child(box);
             this._indicator.menu.addMenuItem(item);
@@ -266,20 +266,20 @@ export default class BitcoinPriceExtension extends Extension {
     }
 
     _showAddDialog() {
-        const dialog = new ModalDialog.ModalDialog({ 
+        const dialog = new ModalDialog.ModalDialog({
             styleClass: 'bitcoin-price-indicator bitcoin-modal-dialog',
             destroyOnClose: true
         });
 
         // Add a title
-        const title = new St.Label({ 
+        const title = new St.Label({
             text: 'Add Bitcoin Price Alert',
             style_class: 'bitcoin-dialog-title'
         });
         dialog.contentLayout.add_child(title);
 
         // Entry field
-        const entry = new St.Entry({ 
+        const entry = new St.Entry({
             hint_text: 'Enter target price (e.g., 120000)',
             style_class: 'bitcoin-entry',
             can_focus: true
@@ -349,11 +349,11 @@ export default class BitcoinPriceExtension extends Extension {
                 const text = new TextDecoder().decode(bytes.get_data());
                 const data = JSON.parse(text);
                 const price = data?.bitcoin?.usd;
-                
+
                 if (typeof price !== 'number') {
                     throw new Error('Invalid price data');
                 }
-                
+
                 // Update label with formatted price
                 this._label.text = `₿ ${price.toLocaleString('en-US', {
                     minimumFractionDigits: 0,

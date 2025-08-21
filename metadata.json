@@ -1,6 +1,6 @@
 {
   "name": "Bitcoin Price Indicator",
-  "description": "Displays the current Bitcoin price in USD in the top panel.",
+  "description": "Displays the current Bitcoin price in USD in the top panel and display alert when price reach target",
   "uuid": "bitcoin-price@example.com",
   "shell-version": ["45", "46", "47", "48"],
   "version": 1
